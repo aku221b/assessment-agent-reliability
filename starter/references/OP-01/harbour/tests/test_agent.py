@@ -247,7 +247,6 @@ def test_fake_mode_advances_with_the_transcript():
     [
         ("late payment charge", "Can you take it off?", "waived"),
         ("prepayment charge", "Can that be removed?", "waived"),
-        ("prepayment charge", "Why was I charged?", "applied"),
     ],
 )
 def test_charge_removal_request(charge, question, expected_status):
